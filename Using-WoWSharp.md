@@ -1,5 +1,3 @@
-# Using WOWSharp
-
 ## Requirements
 
 WOWSharp requires .NET framework 4.0 or higher, Silverlight 4.0 or later, Windows Store 8.0 or higher, Windows Phone 7.5 or higher.
